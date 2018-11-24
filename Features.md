@@ -1,5 +1,3 @@
-## Features
-
 Currently the library supports following coverage of the following Instagram APIs:
 
  - ### Registration / Authorization
