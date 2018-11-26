@@ -213,5 +213,9 @@ Currently the library supports following coverage of the following Instagram API
                  <td><a href="#get-user-story-reel-feed">getUserStoryReelFeed</a></td>
                  <td>Returns reel stories of a specific username</td>
             </tr>
+            <tr>
+                 <td><a href="#upload-photo-to-story">uploadStoryPhoto</a></td>
+                 <td>Uploads a new photo story</td>
+            </tr>
         </tbody>
     </table>
