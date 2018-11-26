@@ -38,7 +38,7 @@ Currently the library supports following coverage of the following Instagram API
     </tbody>
 </table>
 
- - ### User Activities
+ - ### Interacting with users
 
   <table>
     <tbody>
@@ -97,7 +97,7 @@ Currently the library supports following coverage of the following Instagram API
     </tbody>
 </table>
 
- - ### Media
+ - ### Media functions
 
   <table>
        <tbody>
@@ -132,7 +132,7 @@ Currently the library supports following coverage of the following Instagram API
        </tbody>
    </table>
 
- - ### Feeds
+ - ### Interacting with Feeds(explore, timeline and etc)
 
  <table>
         <tbody>
@@ -170,7 +170,7 @@ Currently the library supports following coverage of the following Instagram API
         </tbody>
     </table>
 
-  - ### Direct (Messages)
+  - ### Direct messaging and sharing
 
   <table>
         <tbody>
@@ -193,6 +193,25 @@ Currently the library supports following coverage of the following Instagram API
             <tr>
                 <td><a href="#get-ranked-direct-recipients">getRankedDirectRecipients</a></td>
                 <td>Returns ranked recipients in direct inbox</td>
+            </tr>
+        </tbody>
+    </table>
+
+- ### Stories
+ 
+ <table>
+        <tbody>
+             <tr>
+                 <td><a href="#get-user-story">getUserStory</a></td>
+                 <td>Returns stories of a specific username</td>
+             </tr>
+            <tr>
+                <td><a href="#get-story-feed">getStoryFeed</a></td>
+                <td>Returns available stories in feed</td>
+            </tr>
+            <tr>
+                 <td><a href="#get-user-story-reel-feed">getUserStoryReelFeed</a></td>
+                 <td>Returns reel stories of a specific username</td>
             </tr>
         </tbody>
     </table>
