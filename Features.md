@@ -39,6 +39,14 @@ Currently the library supports following coverage of the following Instagram API
                 <td><a href="#edit-profile">editProfile</a></td>
                 <td>Editing profile info like username, name, email and etc</td>
             </tr>
+            <tr>
+                <td><a href="#remove-profile-picture">removeProfilePicture</a></td>
+                <td>Removes current profile picture</td>
+            </tr>
+            <tr>
+                <td><a href="#upload-profile-picture">uploadProfilePicture</a></td>
+                <td>Uploads new profile picture</td>
+            </tr>
     </tbody>
 </table>
 
