@@ -35,6 +35,10 @@ Currently the library supports following coverage of the following Instagram API
                 <td><a href="#set-new-password">setNewPassword</a></td>
                 <td>Change account password</td>
             </tr>
+            <tr>
+                <td><a href="#edit-profile">editProfile</a></td>
+                <td>Editing profile info like username, name, email and etc</td>
+            </tr>
     </tbody>
 </table>
 
