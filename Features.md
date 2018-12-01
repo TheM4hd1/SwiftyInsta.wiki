@@ -13,6 +13,18 @@ Currently the library supports following coverage of the following Instagram API
             <td>Authorizes a user in the system based on a validated credential</td>
         </tr>
         <tr>
+            <td><a href="#challenge-login">challengeLogin</a></td>
+            <td>Verifies if challenge requires for login</td>
+        </tr>
+        <tr>
+            <td><a href="#verify-method">verifyMethod</a></td>
+            <td>Requests security code based on selected verify method(email or sms)</td>
+        </tr>
+        <tr>
+            <td><a href="#send-verify-code">sendVerifyCode</a></td>
+            <td>Sends security code and authorizes user in system</td>
+        </tr>
+        <tr>
             <td><a href="#logout">logout</a></td>
             <td>De-authorizes a user in the system</td>
         </tr>
