@@ -129,6 +129,10 @@ Currently the library supports following coverage of the following Instagram API
                 <td><a href="#get-user-media">getUserMedia</a></td>
                 <td>Returns the media (posts) uploaded by the current user (logged-in user)</td>
             </tr>
+               <tr>
+               <td><a href="#upload-video">uploadVideo</a></td>
+               <td>Uploads Video from local url to user medias</td>
+           </tr>
            <tr>
                <td><a href="#upload-photo">uploadPhoto</a></td>
                <td>Uploads Photo from local url to user medias</td>
