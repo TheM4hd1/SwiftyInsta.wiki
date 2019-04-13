@@ -107,6 +107,10 @@ Currently the library supports following coverage of the following Instagram API
                 <td>Searchs for a specific username and returns a few information like userPk, profile picture and etc</td>
             </tr>
             <tr>
+                <td><a href="#search-user">searchUser(username)</a></td>
+                <td>Searchs for username and returns a list of related user with info</td>
+            </tr>
+            <tr>
                 <td><a href="#get-user(userPk)">getUser(userPk)</a></td>
                 <td>Returns information about a username like biography, profile picture, followers count and etc</td>
             </tr>
