@@ -13,6 +13,10 @@ Currently the library supports following coverage of the following Instagram API
             <td>Authorizes a user in the system based on a validated credential</td>
         </tr>
         <tr>
+            <td><a href="#web-login">webLogin</a></td>
+            <td>Authorizes a user from instagram login webpage by declaring an InstagramLoginWebView object.</td>
+        </tr>
+        <tr>
             <td><a href="#challenge-login">challengeLogin</a></td>
             <td>Verifies if challenge requires for login</td>
         </tr>
