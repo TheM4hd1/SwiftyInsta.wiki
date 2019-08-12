@@ -1,5 +1,12 @@
-## About SwiftyInsta 
+## About SwiftyInsta
+**Instagram** offers two kinds of APIs to developers. The [Instagram API Platform](https://www.instagram.com/developer/) (extremely limited in functionality and close to being discontinued), and the [Instagram Graph API](https://developers.facebook.com/docs/instagram-api) for _Business_ and _Creator_ accounts only.
 
-**SwiftyInsta** is a `RESTful API Library for Instagram`. It uses **Private API** of Instagram which means you don't need to work with _token_, or _registering_ your application in _Instagram's Review System_.
+However, **Instagram** apps rely on a third type of _API_, the so-called **Private API** or _Unofficial API_, and [SwiftyInsta](https://github.com/TheM4hd1/SwiftyInsta) is an **iOS, macOS, tvOS and watchOS client** for them, written entirely in **Swift**.
+You can try and create a better Instagram experience for your users, or write bots for automating different tasks.
 
-> I've tried to write this library so clearly that no one needed to read documentation, but I've also provided documentation for you with full example of every single method in `SwiftyInstaTest`
+These _Private API_ require no _token_ or _app registration_ but they're not _authorized_ by Instagram for external use.
+Use this at your own risk.
+
+
+## Contributions
+_Pull requests_ and _issues_ are more than welcome.
